@@ -61,16 +61,42 @@ div#formulario > p {
 
 form > div.campo {
     background-color: #5f2c82;
-    display: block;
+    display: flex;
+    align-items: center;
     width: 100%;
-    height: 40px;
+    height: 50px;
     border-radius: 5px;
     margin: 5px 0px;
-
+    padding: 5px;
 }
 
+
 div.campo > label {
-    display:none;
+    display: none;
+}
+
+div.campo {
+    color: rgba(255, 255, 255, 0.943);
+    background-color: black;
+    font-size: 1.8em;
+    width: 40px;
+    padding: 5px;
+}
+
+div.campo > input {
+    background-color: #6dcac7;
+    font-size: 1em;
+    width: calc(100% - 27px);
+    height: 100%;
+    transform: translate(4px);
+    border: 1px;
+    border-radius: 8px;
+    padding: 5px;
+    outline: none;
+}
+
+div.campo > input:focus-within {
+    background-color: white;
 }
 
 form > input[type=submit]{
